@@ -1,4 +1,5 @@
 The results using the same amount of historical information are shown in the tables below, which report the MAE of the baseline and TEFL under different lookback lengths. The better-performing method under the same setup is highlighted in bold, and the last two columns present the MAE at the optimal lookback length and the corresponding improvement percentage.
+
 Results for ETTm1 dataset
 |   Model  |  Method  | Pred_len/Seq_len |     96     |     192    |     288    |     384    |     480    |     672    |     960    |     MIN    |  Imp |
 |:--------:|:--------:|:----------------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----:|
